@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"mcp-demo-server": {
+			"type": "stdio",
+			"command": "java",
+			"args": [
+				"-jar",
+				"/Users/dev142/Documents/MCP/mcp-demo/build/libs/mcp-kotlin-1.0-SNAPSHOT.jar"
+			]
+		}
+	},
+	"inputs": []
+}
