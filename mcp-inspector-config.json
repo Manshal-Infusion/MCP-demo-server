@@ -5,7 +5,7 @@
       "args": [
         "-Dorg.slf4j.simpleLogger.defaultLogLevel=off",
         "-jar",
-        "/Users/dev142/Documents/MCP/mcp-demo/build/libs/mcp-kotlin-1.0-SNAPSHOT.jar"
+        "build/libs/mcp-kotlin-1.0-SNAPSHOT.jar"
       ],
       "env": {
       },

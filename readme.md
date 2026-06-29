@@ -1,7 +1,7 @@
 Connect with the MCP Inspector:
 
 ```shell
-npx @modelcontextprotocol/inspector --config samples/kotlin-mcp-server/mcp-inspector-config.json --server stdio-server
+npx @modelcontextprotocol/inspector --config mcp-inspector-config.json --server stdio-server
  ```
 
 # Developer resources
